@@ -1,0 +1,208 @@
+public class HelloWorld {
+// 叫做main方法，表示程序的主入口
+    public static void main(String[] args) {
+///*输出语句，打印语句。注释的内容不参与编译与运行。
+
+//小括号内容进行输出打印*/  单行多行注释一律不需要进行嵌套
+      System.out.println("Hello World");
+    }
+}
+
+
+关键字：字母全部小写，有颜色标记的字母。
+class：在java中创建或者定义一个类。
+字面量：数据在程序中的书写格式：
+字符串：必须要双引号引起来的内容，内容可以不写，也可以很多
+字符：单引号引起来的，内容只能有一个。这个内容只能有一个
+布尔类型：true 或者false 两种类型
+空类型：空值，null.
+
+java中类名和文件名要保持一致。文件名很长的话：F2+复制，粘贴到类名这里。
+打印数字：
+//整数：
+System.out.println(999);
+System.out.println(-77);
+ 
+//小数：
+System.out.println(1.93);
+System.out.println(-7.79);
+
+//字符串：
+System.out.println("黑马程序员");
+System.out.println("积极");
+
+//字符
+System.out.println("男");
+
+
+//布尔：
+System.out.println(true);
+System.out.println(false);
+
+//空 直接打印System.out.println(null);出错，null无法直接打印，要打印的话必须要以字符串的形式打印
+"null"
+System.out.println(null);
+
+\t:制表符 含义：在打印的时候，把前面字符串的长度补到8或者8的整数倍，最少补一个空格，最多补8个空格。可以单引号也可以双引号引起来。
+System.out.println("abc" +'\t');  这里的\t表示5个空格。
+所以\t在表格数据的时候，可以让数据对齐。制表符在补充空格的时候，之和前面的字符有关系，不看后面的字符串。
+System.out.println("name" +'\t' +"abc");  //这里制表符补了四个空格
+System.out.println("tom" +'\t'+"23"); //这里的制表符补了5个空格
+打印出来的字母都是对齐的形式。
+
+
+
+变量的注意事项：
+1，变量只能存一个值
+2，变量不允许重复定义
+3，一条语句可以定义多个变量
+4，变量在使用之前一定要赋值
+变量：某个数据经常发生变化，需要用变量存储。数据变化的时候，修改变量的值。
+整数：int 浮点：doubles
+格式：数据类型 变量名=数据值；
+输出打印：
+//定义变量并输出
+int a=10;
+System.out.println(a);
+在定义一个a=10就出现问题，变量名不能重复。
+int a=10;
+//修改变量的值：a变为50
+a=50;
+System.out.println(a);
+
+二进制默认：以为0b开头
+十进制：前面不加任何前缀
+八进制：由0-7组成，以0开头
+十六进制：以0x开头，由0-9 和a-f组成
+计算机的数据存储：任意数据都是以二进制的形式来存储的
+包含三个类别：text文本、image图片、sound声音
+//注意这个是语法报错，因为二进制中只有0和1.
+System.out.println(0b123);
+显示器的三个要点：分辨率，像素，三原色。三原色：红、绿、蓝  RGB。
+1920*1020:长 1920个小格子、宽1020个小格子，每个格子就是一个像素。
+
+
+数据类型：基本数据类型和引用数据类型
+取值范围最大是：double 接着是float
+基本数据类型：整数、浮点数、字符、布尔
+int：类型占用四个字节，；long占用8个字节。
+byte b=10;
+System.out.println(b);
+如果要定义一个long类型的变量，需要在数据值后面加一个L作为后缀，大写最好
+long n=999999L;
+System.out.println(n);
+
+float :定义一个float的变量，数据值后面也需要加一个F作为后缀，大写最好。
+float f=10.1F;
+System.out.println(f);
+
+//double:不要要后缀
+ double d=20.2;
+System.out.println(d);
+
+
+//char  char：表示字符
+//String:字符串
+char c= '中'
+System.out.println(c);
+
+//boolean
+
+boolean o =true;
+System.out.println(o);
+
+//定义变量来记录
+String name="送初恋回家"
+int year = 2020;
+double grade=9.0;
+System.out.println(name);
+System.out.println(year);
+System.out.println(grade);
+
+ //手机价格
+double price=1699.00;
+//手机品牌
+String name ="华为"；
+System.out.println(name);
+System.out.println(price);
+
+
+标识符：给类、变量、方法等起的名字
+标识符命名：由数字、下划线、字母和美元符号组成。不能以数字开头，不能是关键字，区分大小写。
+小驼峰命名法：适合方法、变量
+一个单词：全部小写，标识符由多个单词组成：第一个单词首字母小写，其他首字母大写，firstName.
+大驼峰命名法：适合类名。
+标识符是一个单词：首字母大写，Student.标识符由多个单词组成，每个字母的首字母都要大写。
+例：GoodStudent.
+
+
+键盘录入：java中已经写好了一个Scanner的类，这个类可以接收键盘输入的数字。
+步骤：
+1，导包
+import java.util.Scanner;//导出的包必须定义在类的上边
+2，创建对象，--表示要使用Scanner类,只有sc是变量名，可以修改
+Scanner sc =new Scanner(System.in);
+3,接收数据
+int i = sc.nextInt();--只有i是变量名，可以修改
+System.out.println(i);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
